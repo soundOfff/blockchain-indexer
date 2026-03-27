@@ -1,0 +1,30 @@
+### Health Check
+GET http://localhost:8080/health
+
+### Get Exchange Rate
+GET http://localhost:8080/rate?inToken=USDC&outToken=ETH&amount=100
+
+### Get Blocks
+GET http://localhost:8080/blocks?n=5
+
+### Send Transaction
+POST http://localhost:8080/send
+Content-Type: application/json
+
+{
+  "from": 0,
+  "to": 1,
+  "amount": 100,
+  "token": "NEX"
+}
+
+### Swap Transaction
+POST http://localhost:8080/swap
+Content-Type: application/json
+
+{
+  "account": 2,
+  "inToken": "USDC",
+  "outToken": "ETH",
+  "amount": 50
+}
